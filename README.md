@@ -50,7 +50,7 @@ Standard plugin folders if building or installing on other platforms:
 
 All plugins in this suite are in beta. Prebuilt release downloads currently ship Windows x64 binaries (`VST3` and `Standalone`); macOS and Linux release builds are not kept up to date yet. Releases are unsigned, so Windows SmartScreen may ask for confirmation on first launch. Features and UI layouts can change between releases.
 
-Source code lives in a separate private repository.
+Source code is available at [alanmarcero/openWallLimiter](https://github.com/alanmarcero/openWallLimiter).
 
 ## License
 
