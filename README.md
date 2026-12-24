@@ -18,7 +18,7 @@ Mastering brickwall limiter with five response styles, pre-limiter high-pass and
 | Safe | Slow recovery with intentional clipping disabled. |
 | Classic | Steady recovery profile. |
 
-- Pre-limiter linear-phase high-pass (10 to 200 Hz) and low-pass (8 to 24 kHz) filters with 12, 24, 48, 72, and 96 dB/oct slopes.
+- Pre-limiter linear-phase high-pass (10 to 200 Hz) and Butterworth low-pass (8 to 24 kHz) filters with 12, 24, 48, 72, and 96 dB/oct slopes.
 - Threshold and Ceiling controls (-30 to 0 dB) with optional linking, plus Input drive (-12 to +12 dB), Stereo width (0% to 200%), and Spectral tilt (-6 to +6 dB).
 - Release multiplier (0.1x to 10x), Clip allowance (0% to 100%), Upward compression (0 to +10 dB), independent Transient link and Release link controls, and Lookahead (0 to 10 ms).
 - True peak protection with Off, 2x, 4x, 8x, or 16x oversampling (True peak runs at 4x or higher). Reported host latency stays constant when switching lookahead, oversampling, or true peak.
