@@ -34,8 +34,7 @@ Manual install on Windows x64:
 
 1. Download `openWallLimiter-Windows-x64.zip` from the [latest release](https://github.com/alanmarcero/openWallLimiter-releases/releases/latest) (SHA-256 checksums are included in `SHA256SUMS.txt`).
 2. Extract `openWallLimiter.vst3` into `C:\Program Files\Common Files\VST3\`.
-3. Optionally extract the standalone executable to any folder.
-4. Rescan plugins in your DAW.
+3. Rescan plugins in your DAW.
 
 Standard plugin folders if building or installing on other platforms:
 
@@ -48,7 +47,7 @@ Standard plugin folders if building or installing on other platforms:
 
 ## Platform status
 
-All plugins in this suite are in beta. Prebuilt release downloads currently ship Windows x64 binaries (`VST3` and `Standalone`); macOS and Linux release builds are not kept up to date yet. Releases are unsigned, so Windows SmartScreen may ask for confirmation on first launch. Features and UI layouts can change between releases.
+All plugins in this suite are in beta. Prebuilt release downloads currently ship the Windows x64 `VST3` only; macOS and Linux release builds are not kept up to date yet. Releases are unsigned, so Windows SmartScreen may ask for confirmation on first launch. Features and UI layouts can change between releases.
 
 Source code is available at [alanmarcero/openWallLimiter](https://github.com/alanmarcero/openWallLimiter).
 
